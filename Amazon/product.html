@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            
+            background-color: white;
+        }
+
+        
+        /* LEFT - IMAGE */
+        .left img {
+             width: 200px;
+            margin-top: 80px;
+            margin-left: 160px;
+        }
+
+        /* CENTER - DETAILS */
+       .product-center {
+    max-width: 400px;
+    font-family: Arial, sans-serif;
+    color: #111;
+    line-height: 1.4;
+    margin-left: 160px;
+    
+  }
+ 
+  .product-title {
+    font-size: 24px;
+    font-weight: 510;
+  }
+  .brand {
+    color: #007185;
+    font-size: 14px;
+    margin: 5px 0 10px;
+  }
+  .rating {
+    color: #FF9900;
+    font-weight: bold;
+    font-size: 16px;
+  }
+  .stars {
+    font-size: 18px;
+  }
+  .rating-count {
+    color: #555;
+    font-size: 14px;
+    margin-left: 6px;
+  }
+  hr {
+    border: 0.5px solid #ccc;
+    margin: 15px 0;
+  }
+  .price-section {
+    font-size: 22px;
+    color: #B12704;
+    margin-bottom: 8px;
+  }
+  .discount {
+    color: #B12704;
+    font-weight: 700;
+    margin-right: 10px;
+  }
+  .price sup {
+    font-size: 14px;
+  }
+  .mrp {
+    color: #555;
+    font-size: 14px;
+  }
+  .taxes {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 12px;
+  }
+  .offers-box {
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    
+  }
+  .offers-box strong {
+    color: #B12704;
+  }
+  .offers-box ul {
+    margin: 8px 0 0 20px;
+    padding: 0;
+  }
+  .offers-box li {
+    margin-bottom: 6px;
+  }
+  .offers-box a {
+    color: #007185;
+    text-decoration: none;
+  }
+  .offers-box a:hover {
+    text-decoration: underline;
+  }
+  .icons-row {
+    display: flex;
+    gap: 25px;
+    font-size: 12px;
+    color: #007185;
+    margin-bottom: 15px;
+  }
+  .icons-row div {
+    text-align: center;
+    width: 90px;
+  }
+  .icons-row i {
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+  .stock-status {
+    color: #007600;
+    font-weight: 700;
+    font-size: 16px;
+  }
+
+  
+
+ 
+
+        /* RIGHT - CART BOX */
+        .right {
+            width: 250px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+             margin-left: 70px; 
+              height: 300px;
+        }
+
+        .right button {
+            width: 100%;
+            background: #FFD814;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .right button:hover {
+            background: #F7CA00;
+        }
+
+.heading {
+    text-align: left;
+    font-size: 20px;
+    margin-bottom: 10px;
+    
+  }
+
+  .img-box {
+    text-align: center;
+  }
+
+  .img-box img {
+    width: 970px;
+  }
+
+  .image-container {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  gap: 16px; /* images ke beech gap */
+}
+
+.image-container img {
+  width: 310px; /* size adjust kar sakte ho */
+  height: auto;
+}
+
+/* Section container */
+.section3 {
+  display: flex; /* left aur right ek line me */
+  justify-content: center; /* pura section center screen me */
+  align-items: flex-start; /* left text aur right image top aligned */
+  gap: 30px; /* left-right ke beech gap */
+  max-width: 1000px; /* section max width */
+  margin: 0 auto; /* center align screen me */
+  padding: 20px;
+}
+
+/* LEFT SIDE */
+
+
+.left h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  margin-top: 40px;
+  margin-left: 10px;
+}
+
+.left p {
+  margin-bottom: 15px;
+  line-height: 1.6; /* readability ke liye */
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.left ul {
+  padding-left: 20px; /* bullets thoda andar */
+  margin-top: 10px;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.left ul li {
+  margin-bottom: 8px; /* bullet spacing */
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+/* RIGHT SIDE */
+.right2 {
+  /* right side flexible */
+  display: flex;
+  justify-content: center; /* image center me */
+  align-items: flex-start;
+}
+
+.right2 img {
+  width: 300px; /* image size adjust kar sakte ho */
+  margin-right: 12px;
+
+}
+
+.product-description {
+   /* optional: readability ke liye */
+  margin: 0 auto;     /* block ko center me rakhe screen par */
+  padding: 0;         /* koi extra left/right gap nahi */
+    /* poora text straight left */
+}
+
+.product-description h2 {
+  margin: 0 0 10px 0; /* heading ke niche gap */
+  font-size: 22px;
+  margin-left: 10px;
+}
+
+.product-description p {
+  margin: 0;
+  line-height: 1.6;  /* readability */
+  margin-left: 50px;
+  font-size: 14px;
+  color: #555;;
+}
+
+    </style>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+
+                 <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="add-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-sec">India</p>
+                    </div>
+                 </div>
+
+                 <div class="nav-search">
+                    <select class="search-select">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="search-input">
+                    <div class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                 </div>
+
+                 <div class="nav-signin border">
+                 <p><span>Hello, sign in</span></p>
+                 <p class="nav-sec">Account & Lists</p>
+                 </div>
+
+                 <div class="nav-return border">
+                 <p><span>Returns</span></p>
+                 <p class="nav-sec">& Orders</p>
+                 </div>
+
+                 <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    cart
+                 </div>
+                   </div>
+
+                 <div class="panel">
+                    <div class="panel-all">
+                        <i class="fa-solid fa-bars"></i>
+                        All
+                    </div>
+                    <div class="panel-ops">
+                    <a href="fresh.html">Fresh</a>
+                    <a href="mxplayer.html">Mx Player</a>
+                    <a href="sell.html">Sell</a>
+                    <a href="bestseller.html">Bestseller</a>
+                    <a href="Today's Deal.html">Today's Deal</a>
+                    <a href="Home&Kitchen">Home&Kitchen</a>
+                    <a href="Mobile">Mobile</a>
+                    <a href="Fashion">Fashion</a>
+                    <a href="Computers">Computers</a>
+                    </div>
+                    <div class="panel-deals">
+                        Shop deals in Electronics
+                    </div>
+                </div>
+    </header>
+    
+        
+
+
+<div class="container">
+    <!-- LEFT -->
+    <div class="left">
+        <img src="real 9.jpg" alt="Product Image" >
+    </div>
+
+    <!-- CENTER -->
+    <div class="product-center">
+
+  <h1 class="product-title">Real Fruit Power Real Masala Mixed Fruit 1L, 1 kg</h1>
+  <p class="brand">Dabur</p>
+
+  <div class="rating">
+    <span class="stars">★★★★☆</span> <span class="rating-count">(955)</span>
+  </div>
+
+  <p><strong>1K+</strong> bought in past month</p>
+
+  <hr>
+
+  <div class="price-section">
+   
+    <span class="price">₹70<sup>00</sup></span>
+    <small>(₹7.00 / 100 ml)</small><br>
+    <del class="mrp">₹140.00</del>
+  </div>
+
+  <p class="taxes">Inclusive of all taxes</p>
+
+  <div class="offers-box">
+    <p><strong>Save Extra</strong> with 2 offers</p>
+    <ul>
+      <li><strong>Cashback:</strong> Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on some products. <a href="#">Details</a></li>
+      <li><strong>Partner Offers:</strong> Get GST invoice and save up to 18% on business purchases. <a href="#">Sign up for free</a> | <a href="#">Details</a></li>
+    </ul>
+  </div>
+
+  <div class="icons-row">
+    <div><i class="fas fa-truck"></i><br>Free Delivery</div>
+    <div><i class="fas fa-undo"></i><br>Non-Returnable</div>
+    <div><i class="fas fa-shipping-fast"></i><br>Amazon Delivered</div>
+    <div><i class="fas fa-award"></i><br>Top Brand</div>
+    <div><i class="fas fa-lock"></i><br>Secure transaction</div>
+  </div>
+
+  <p class="stock-status">In Stock</p>
+
+</div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <h3 id="priceBox"></h3>
+        <p>In Stock</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+</div>
+
+<hr>
+
+<h2 class="heading">From the manufacturer</h2>
+
+<div class="img-box">
+  <img src="real 1.jpg">
+</div>
+
+<div class="image-container">
+  <img src="real 3.jpg" alt="">
+  <img src="real 5.jpg" alt="">
+  <img src="real 7.jpg" alt="">
+</div>
+
+<div class="img-box">
+  <img src="mixed  fruit 1.jpg">
+</div>
+
+<div class="section3">
+  
+  <!-- LEFT SIDE -->
+  <div class="left 2">
+    <h2>MADE FROM THE JUICE OF BEST FRUITS</h2>
+    
+    <p>
+      Réal, The No.1 Juice and Nectar brand in India, has been ensuring fruit nutrition for millions of
+       Indian families for many decades. Choose from an exciting range 
+      of 22 variants and relish fruit goodness today!
+    </p>
+
+    <ul>
+      <li><b>All Time Favourites</b> - Mixed Fruit, Mango, Apple, Pineapple & Orange</li>
+      <li><b>Exotic Fruits</b> - Guava, Litchi, Mosambi, Tomato, Pomegranate, Peach, Aloe Kiwi, Grape, Cranberry</li>
+      <li><b>Premium Range</b> - Alphonso Mango, Pink Guava, Mixed Berries</li>
+      <li><b>Ethnic Range</b> - Masala Aampanna, Masala Guava, Masala Sugarcane, Masala Pomegranate, Masala Mixed Fruit</li>
+    </ul>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right2">
+   <img src="made 1.jpg" alt="">
+  </div>
+
+</div>
+
+<div class="img-box">
+  <img src="flovour.jpg">
+  <hr>
+</div>
+
+
+<div class="product-description">
+  <h2>Product description</h2>
+  <p>
+    DABUR Real Masala Mixed Fruit Juice - 1L | No Added Preservatives, No Artificial Colours & Artificial Flavours | Goodness of Best Fruits with Chatpata Masala | Daily Dose of Fruit Nutrition
+  </p>
+</div>
+<script>
+    let products = [
+        {
+            id: 1,
+            name: "Real Fruit Juice 1L",
+            price: 70,
+            desc: "Masala Mixed Fruit Juice - Fresh & Healthy",
+            image: "mixed.jpg"
+        }
+    ];
+
+    let params = new URLSearchParams(window.location.search);
+    let id = params.get("id");
+
+    let product = products.find(p => p.id == id);
+
+    document.getElementById("name").innerText = product.name;
+    document.getElementById("price").innerText = "₹" + product.price;
+    document.getElementById("priceBox").innerText = "₹" + product.price;
+    document.getElementById("desc").innerText = product.desc;
+    document.getElementById("image").src = product.image;
+
+    function addToCart() {
+        alert("Added to cart!");
+    }
+</script>
+
+
+
+
+
+</body>
+</html>

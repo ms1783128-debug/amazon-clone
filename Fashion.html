@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+    .fashion-section {
+  padding: 20px;
+  background: #fff;
+}
+
+/* Row */
+.categories {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;     /* 👈 scroll */
+}
+
+/* Each item */
+.cat {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Round Image */
+.cat img {
+  width: 140px;
+  height: 140px;
+  /* 👈 circle */
+ 
+  /* 👈 light yellow bg */
+  padding: 10px;
+}
+
+/* Text */
+.cat p {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.head2{
+    margin-left: 20px;
+}
+
+.main-section {
+  padding: 20px;
+}
+
+/* Top Image */
+.top-banner img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Section */
+/* Box */
+
+
+
+
+
+/* Slider container */
+.slider-box {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;        /* 👈 MOST IMPORTANT */
+  position: relative;
+  border-radius: 10px;
+}
+
+
+.slides {
+  display: flex;
+  width: 100%;   /* 👈 7 + 7 = 14 images */
+  animation: slide 15s linear infinite;
+}
+
+.slides img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  flex-shrink: 0;   /* 👈 IMPORTANT */
+}
+
+
+/* Animation */
+@keyframes slide {
+
+  /* 1 */
+  0%   { transform: translateX(0); }
+  10%  { transform: translateX(0); }
+
+  /* 2 */
+  14%  { transform: translateX(-100%); }
+  24%  { transform: translateX(-100%); }
+
+  /* 3 */
+  28%  { transform: translateX(-200%); }
+  38%  { transform: translateX(-200%); }
+
+  /* 4 */
+  42%  { transform: translateX(-300%); }
+  52%  { transform: translateX(-300%); }
+
+  /* 5 */
+  56%  { transform: translateX(-400%); }
+  66%  { transform: translateX(-400%); }
+
+  /* 6 */
+  70%  { transform: translateX(-500%); }
+  80%  { transform: translateX(-500%); }
+
+  /* 7 */
+  84%  { transform: translateX(-600%); }
+  94%  { transform: translateX(-600%); }
+
+  /* Back */
+  100% { transform: translateX(0); }
+}
+
+.brand-section {
+  padding: 20px;
+  background: #fff;
+}
+
+.cat2 {
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+
+/* Round Image */
+.cat2 img {
+  width: 210px;
+  height: 280px;
+  /* 👈 circle */
+ 
+  /* 👈 light yellow bg */
+  padding: 14px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .card8 {
+    background: whitesmoke;
+    width: 180px;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: relative;
+    height: 180px;
+  }
+
+  .card8 img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+  }
+
+  .discount {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #cc0c39;
+    color: white;
+    font-size: 12px;
+    padding: 4px 6px;
+    border-radius: 4px;
+  }
+
+  .title5 {
+    font-size: 13px;
+    margin: 8px 0;
+    height: auto;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+
+  .price5 {
+    font-size: 18px;
+    font-weight: 200px;
+    margin-top: 10px;
+  }
+
+  .mrp {
+    font-size: 12px;
+    text-decoration: line-through;
+    color: gray;
+  }
+
+  .deal {
+    color: red;
+    font-size: 12px;
+  }
+
+  
+
+
+</style>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+
+                 <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="add-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-sec">India</p>
+                    </div>
+                 </div>
+
+                 <div class="nav-search">
+                    <select class="search-select">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="search-input">
+                    <div class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                 </div>
+
+                 <div class="nav-signin border">
+                 <p><span>Hello, sign in</span></p>
+                 <p class="nav-sec">Account & Lists</p>
+                 </div>
+
+                 <div class="nav-return border">
+                 <p><span>Returns</span></p>
+                 <p class="nav-sec">& Orders</p>
+                 </div>
+
+                 <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    cart
+                 </div>
+                   </div>
+
+                 <div class="panel">
+                    <div class="panel-all">
+                        <i class="fa-solid fa-bars"></i>
+                        All
+                    </div>
+                    <div class="panel-ops">
+                       <a href="index.html">Home</a>
+                    <a href="fresh.html">Fresh</a>
+                     <a href="sell.html">Sell</a>
+                    <a href="bestseller.html">Bestseller</a>
+                    <a href="Today's Deal.html">Today's Deal</a>
+                    <a href="Mobile.html">Mobile</a>
+                    <a href="Fashion">Fashion</a>
+                    </div>
+                    <div class="panel-deals">
+                        Shop deals in Electronics
+                    </div>
+                </div>
+    </header>
+
+    <section class="fashion-section">
+
+  <h2 class="head2">Amazon Fashion</h2>
+
+  <hr>
+
+  <div class="categories">
+
+    <div class="cat">
+      <img src="men 1.png">
+      <p>Men's clothing</p>
+    </div>
+
+    <div class="cat">
+      <img src="girl.png">
+      <p>Women's clothing</p>
+    </div>
+
+    <div class="cat">
+      <img src="kids.png">
+      <p>Kids' fashion</p>
+    </div>
+
+    <div class="cat">
+      <img src="footwear.png">
+      <p>Footwear</p>
+    </div>
+
+    <div class="cat">
+      <img src="bags.png">
+      <p>Luggage & bags</p>
+    </div>
+
+    <div class="cat">
+      <img src="jewellery.png">
+      <p>Jewellery</p>
+    </div>
+
+    <div class="cat">
+      <img src="watches.png">
+      <p>Watches</p>
+    </div>
+
+    
+
+    
+
+  </div>
+
+</section>
+
+<section class="main-section">
+
+  <!-- Top Image -->
+  <div class="top-banner">
+    <img src="back.jpg">
+  </div>
+
+  <!-- Slider -->
+  <div class="slider-box">
+
+  <div class="slides">
+    <img src="cloth.png">
+    <img src="bags 1.jpg">
+    <img src="watches 1.png">
+    <img src="foot.jpg">
+    <img src="jewellery 1.jpg">
+    <img src="bags 2.jpg">
+    <img src="shoes 1.jpg">
+
+
+    <img src="cloth.png">
+    <img src="bags 1.jpg">
+    <img src="watches 1.png">
+    <img src="foot.jpg">
+    <img src="jewellery 1.jpg">
+    <img src="bags 2.jpg">
+    <img src="shoes 1.jpg">
+  </div>
+
+</div>
+
+</section>
+
+<section class="brand-section">
+
+  <h2>Top brands on offer</h2>
+
+   <div class="cat2">
+      <img src="img 1.png">
+       <img src="img 2.png">
+        <img src="img 3.png">
+         <img src="img 4.png">
+          <img src="img 5.png">
+           <img src="img 6.png">
+           <img src="img 7.png">
+           <img src="img 8.png">
+           <img src="img 9.png">
+           <img src="img 10.png">
+           
+     
+    </div>
+
+    </section>
+   
+
+    <div class="section2">
+
+  <!-- Top Heading -->
+ 
+
+  <!-- Slider -->
+  <div class="slider">
+
+   
+
+    
+
+      <!-- Card -->
+      <div class="container">
+
+  <!-- Card 1 -->
+  <div class="card8">
+    <div class="discount">17% off</div>
+    <img src="screen.jpg" />
+    <div class="title5">The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50</div>
+    <div class="price5">₹413</div>
+    <div class="mrp">₹499.00</div>
+    <div class="deal">Limited time deal</div>
+   
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card8">
+    <div class="discount">73% off</div>
+    <img src="anarkali.jpg" />
+    <div class="title5">KLOSIA Women's Rayon Printed Anarkali Kurta</div>
+    <div class="price5">₹799</div>
+    <div class="mrp">₹2,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">11% off</div>
+    <img src="ceta.jpg" />
+    <div class="title5">Cetaphil Gentle Skin Hydrating Face Wash 236ml</div>
+    <div class="price5">₹687</div>
+    <div class="mrp">₹769.00</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">82% off</div>
+    <img src="safari 1.jpg" />
+    <div class="title5">Safari Omega spacious/large laptop backpack with Rain</div>
+    <div class="price5">₹619</div>
+    <div class="mrp">₹3,395</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">70% off</div>
+    <img src="suit.jpg" />
+    <div class="title5">ANNI Designer Pure Cotton Embroidered Kurta Set </div>
+    <div class="price5">₹788</div>
+    <div class="mrp">₹2,599</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+  
+
+</div>
+
+
+
+
+
+    </div>
+
+
+    <div class="slider">
+
+   
+
+    
+
+      <!-- Card -->
+      <div class="container">
+
+  <!-- Card 1 -->
+  <div class="card8">
+    <div class="discount">67% off</div>
+    <img src="t shirt.jpg" />
+    <div class="title5">DEELMO Men's Cotton Blend Solid Regular Fit Full Sleeve</div>
+    <div class="price5">₹495</div>
+    <div class="mrp">₹1,499.00</div>
+    <div class="deal">Limited time deal</div>
+   
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card8">
+    <div class="discount">73% off</div>
+    <img src="anarkali 1.jpg" />
+    <div class="title5">KLOSIA Women Embroidery Solid Anarkali Kurta and Pant Set with Dupatta</div>
+    <div class="price5">₹799</div>
+    <div class="mrp">₹2,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">75% off</div>
+    <img src="shirt.jpg" />
+    <div class="title5">DEELMO Men's Regular Fit Button Down Dress Shirts Textured Long Sleeve </div>
+    <div class="price5">₹495</div>
+    <div class="mrp">₹1,999.00</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">67% off</div>
+    <img src="kurta.jpg" />
+    <div class="title5">FINIVO FASHION Men’s Cotton Blend Short Kurta with Full Sleeves  </div>
+    <div class="price5">₹495</div>
+    <div class="mrp">₹1,4999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">94% off</div>
+    <img src="combo.jpg" />
+    <div class="title5">HELLCAT Boys Round Neck Printed Blended Cotton Tshirt -Combo Pack of 2  </div>
+    <div class="price5">₹390</div>
+    <div class="mrp">₹6,495</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+  
+
+</div>
+
+
+
+
+
+    </div>
+
+
+    <div class="slider">
+
+   
+
+    
+
+      <!-- Card -->
+      <div class="container">
+
+  <!-- Card 1 -->
+  <div class="card8">
+    <div class="discount">50% off</div>
+    <img src="saree.jpg" />
+    <div class="title5">C J Enterprise Women's Pure Kanjivaram Silk Saree Soft Design With Blouse</div>
+    <div class="price5">₹498</div>
+    <div class="mrp">₹999.00</div>
+    <div class="deal">Limited time deal</div>
+   
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card8">
+    <div class="discount">78% off</div>
+    <img src="arms.jpg" />
+    <div class="title5">V.E UV Sun Protection Arm Sleeves for Men & Women, UPF 50 Arm Cover  </div>
+    <div class="price5">₹357</div>
+    <div class="mrp">₹1,599</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">89% off</div>
+    <img src="short.jpg" />
+    <div class="title5">SMOWKLY Authentics Classic Men's Ribbed Polycotton  Stretch Shorts </div>
+    <div class="price5">₹495</div>
+    <div class="mrp">₹4,699.00</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">62% off</div>
+    <img src="trouser.jpg" />
+    <div class="title5">SMOWKLY Men's Premium Relaxed Fit Stretchable & Comfortable Loose Fit Trouser</div>
+    <div class="price5">₹495</div>
+    <div class="mrp">₹1,299</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card8">
+    <div class="discount">68% off</div>
+    <img src="pack.jpg" />
+    <div class="title5">7pcs Set Travel Organizer Packing Cubes Lightweight  </div>
+    <div class="price5">₹474</div>
+    <div class="mrp">₹1,499</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+  
+
+</div>
+
+
+
+
+
+    </div>
+
+
+
+    </div>

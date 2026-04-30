@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sell</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+
+                 <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="add-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-sec">India</p>
+                    </div>
+                 </div>
+
+                 <div class="nav-search">
+                    <select class="search-select">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="search-input">
+                    <div class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                 </div>
+
+                 <div class="nav-signin border">
+                 <p><span>Hello, sign in</span></p>
+                 <p class="nav-sec">Account & Lists</p>
+                 </div>
+
+                 <div class="nav-return border">
+                 <p><span>Returns</span></p>
+                 <p class="nav-sec">& Orders</p>
+                 </div>
+
+                 <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    cart
+                 </div>
+                   </div>
+
+                 <div class="panel">
+                    <div class="panel-all">
+                        <i class="fa-solid fa-bars"></i>
+                        All
+                    </div>
+                    <div class="panel-ops">
+                       <a href="index.html">Home</a>
+                    <a href="fresh.html">Fresh</a>
+                   
+                    <a href="sell.html">Sell</a>
+                    <a href="bestsellers.html">Bestsellers</a>
+                    <a href="Today's Deal.html">Today's Deal</a>
+                    <a href="Mobile">Mobile</a>
+                    <a href="Fashion.html">Fashion</a>
+                    </div>
+                    <div class="panel-deals">
+                        Shop deals in Electronics
+                    </div>
+                </div>
+    </header>
+    
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    background-color:  whitesmoke;
+  }
+
+  .left {
+    width: 50%;
+  }
+
+  .heading {
+    font-size: 70px;
+    font-weight: 400px;
+    line-height: 70px;
+    
+  }
+
+  .heading span {
+    color: rgb(248, 98, 29);
+     font-size: 70px;
+     font-weight: 300px;
+  }
+
+  .paragraph {
+    margin-top: 20px;
+    font-size: 23px;
+    font-weight: 300px;
+    margin-left: 30px;
+  }
+
+  .btn {
+    margin-top: 25px;
+    padding: 19px 38px;
+    background-color: rgb(248, 98, 29);
+    color: black;
+    border: 2px solid white;
+    outline: 2px solid white;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 30px;
+    font-size: 18px;
+  }
+
+  .right {
+    width: 38%;
+     margin-right: 50px;
+     
+  }
+
+  .right img {
+    width: 100%;
+    height: auto;
+  }
+
+  .img-box2 {
+  width: 100%;
+   /* 👈 full screen height */
+  overflow: hidden;
+   padding: 0 10px;    /* 👈 left & right gap */
+  box-sizing: border-box; /* padding include ho width me */
+}
+
+.img-box2 img {
+  width: 100%;
+  height: 200%;
+  object-fit: cover; /* 👈 image full cover kare */
+  display: block;
+}
+
+.main-section {
+  background: white;
+  padding: 60px 80px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 50%;
+}
+
+.left p {
+  font-size: 21px;
+  color: #1a1a1a;
+  line-height: 1.3;
+  font-weight: 300px;
+}
+
+.link {
+  margin-top: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ff4d4d;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 70px;
+  margin-left: 10px;
+}
+
+.sub-text {
+  margin-top: 15px;
+  font-size: 17px;
+}
+
+.bottom {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.benefit-text {
+  font-size: 15px;
+  font-weight: 300;
+  margin-left: 10px;
+}
+
+.plus {
+  font-size: 28px;     /* 👈 + bada */
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.line {
+  margin-top: 10px;
+  height: 1px;
+  background: #ccc;
+}
+
+/* RIGHT SIDE */
+.right2 {
+  width: 40%;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.right2 img {
+  width: 50%;
+  
+}
+
+.steps-section {
+  padding: 10px 60px;
+}
+
+/* BORDER BOX */
+.steps-container {
+  border: 2px solid #0073e6;
+ 
+  
+  background: #fff;
+  width: 90%;          /* 👈 bada width */
+  margin: auto;        /* center me aayega */
+  border: 2px solid #0073e6;
+  border-radius: 12px;
+  padding: 20px;       /* 👈 andar space bhi bada */
+ 
+}
+
+/* HEADING INSIDE BORDER */
+.steps-container h1 {
+  text-align: center;
+ 
+  font-size: 50px;
+}
+
+/* ROW (2 steps per row) */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  margin-top: 50px;
+}
+
+/* STEP BOX */
+.step {
+  display: flex;
+  align-items: center;
+  width: 48%;
+  gap: 25px;
+}
+
+/* IMAGE */
+.step img {
+  width: 140px;
+  margin-right: 15px;
+}
+
+/* TEXT */
+.step-content h3 {
+  margin: 0;
+  font-size: 22px;
+   margin-bottom: 15px; 
+}
+
+.step-content p {
+  margin-top: 5px;
+  color: #555;
+  font-size: 16px;
+}
+
+.why-sell-section {
+ 
+  text-align: center;
+  background: #fff;
+  
+  border-radius: 12px;
+  width: 90%;
+  margin: 50px auto;
+}
+
+/* Main Heading */
+.why-sell-section h1 {
+  font-size: 45px;
+  margin-bottom: 50px;
+  color: #272626;
+}
+
+/* Boxes Container (horizontal row) */
+.boxes-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: nowrap;
+  margin-bottom: 40px;
+  
+}
+
+/* Individual Box */
+.box {
+  background: #fff;  /* white background */
+  border-radius: 12px;
+  padding: 20px;
+  width: 330px;
+  text-align: left;
+  
+  /* Shadow */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* subtle shadow */
+  transition: transform 0.3s, box-shadow 0.3s;
+  height: 150px;
+}
+
+
+
+
+/* Box Heading */
+.box h3 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* Blue Line under heading */
+.box .line {
+  width: 300px;
+  height: 3px;
+  background-color: #0073e6;
+  margin: 10px 0;
+}
+
+/* Paragraph inside box */
+.box p {
+  font-size: 15px;
+  color: rgb(68, 65, 65);
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+/* Button */
+.why-sell-section .btn4 {
+  background-color:orangered; 
+  color: black;
+  padding: 15px 40px;
+  border-radius: 40px;
+  border: 2px solid white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+/* Responsive: Stack boxes on smaller screens */
+@media screen and (max-width: 1000px) {
+  .boxes-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .box {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  
+  <!-- Left Side -->
+  <div class="left">
+    <div class="heading">
+      ZERO referral fee on over <span>12.5 crore products</span>
+    </div>
+
+    <div class="paragraph">
+      Register with a valid GSTIN and an active bank account to become an Amazon.in seller.
+    </div>
+
+    <button class="btn">Get Started</button>
+  </div>
+
+  <!-- Right Side -->
+  <div class="right">
+    <img src="free.jpg" alt="Image">
+  </div>
+
+
+  
+</div>
+
+<div class="img-box2">
+    <img src="zero.gif">
+</div>
+
+<div class="main-section">
+  <div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+      <p>
+        Sellers can now get further benefits on multi-unit purchases, enjoying up to 90%+ savings in fees on additional units sold. By creating promotions like "Buy 2, Get 10% Off", sellers can maximize their savings under the new fee structure.
+      </p>
+
+      <div class="link">Create promotions here →</div>
+
+      <div class="badge">Amazon Bazaar</div>
+
+      <p class="sub-text">
+        Sellers on Amazon Bazaar will continue to enjoy zero referral fees on numerous products across a wide spectrum of categories, and can now benefit from reduction of up to ₹18 in weight handling fees!
+      </p>
+
+      <div class="bottom">
+        <span class="benefit-text">Other benefits</span>
+        <span class="plus">+</span>
+      </div>
+
+      <div class="line"></div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right2">
+      <img src="Final.png" alt="">
+    </div>
+
+  </div>
+</div>
+
+<div class="steps-section">
+
+  <div class="steps-container">
+
+    <h1>How to sell on Amazon.in?</h1>
+
+    <!-- ROW 1 -->
+    <div class="row">
+      <div class="step">
+        <img src="1.jpg">
+        <div class="step-content">
+          <h3>Step 1: Register your account</h3>
+          <p>Register on Amazon with GST/PAN details<br> and an active bank account</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <img src="2.jpg">
+        <div class="step-content">
+          <h3>Step 2:  Choose storage & shipping</h3>
+          <p>Choose storage, packaging, and delivery options</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row">
+      <div class="step">
+        <img src="3.jpg">
+        <div class="step-content">
+          <h3>Step 3: List your products</h3>
+          <p>List your products by providing product and brand details</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <img src="4.png">
+        <div class="step-content">
+          <h3>Step 4: Complete orders & get paid</h3>
+          <p>Deliver orders to customers on time and get paid within 7 days of delivery</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="why-sell-section">
+
+  <!-- Main Heading -->
+  <h1>Why become a seller on Amazon.in?</h1>
+
+  <!-- Boxes -->
+  <div class="boxes-container">
+    
+    <!-- Box 1 -->
+    <div class="box">
+      <h3>Crores of customers</h3>
+      <div class="line"></div>
+      <p>Reach crores of customers on Amazon.in, India's most visited shopping destination.</p>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="box">
+      <h3>26,800 crorepati sellers</h3>
+      <div class="line"></div>
+      <p>95,500 lakhpati sellers in 2023 alone. You could be next.</p>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="box">
+      <h3>Unbeatable Reach</h3>
+      <div class="line"></div>
+      <p>Deliver to 100% of India's serviceable pincodes, through Easy Ship & Fulfillment by Amazon.</p>
+    </div>
+
+  </div>
+
+  <!-- Button -->
+  <button class="btn4">Start Selling </button>
+
+</div>
+
+<footer>
+        <div class="foot-panel1">
+            Back to Top
+        </div>
+
+        <div class="foot-panel2">
+            <ul>
+            <p>Get to Know Us</p>
+            <a>About Amazon</a>
+            <a>Careers</a>
+            <a>Press Releases</a>
+            <a>Amazon Science</a>
+            </ul>
+
+             <ul>
+            <p>Connect with Us</p>
+            <a>Facebook</a>
+            <a>Twitter</a>
+            <a>Instagram</a>
+            </ul>
+
+             <ul>
+            <p>Make Money with Us</p>
+            <a>Sell on Amazon</a>
+            <a>Sell under Amazon Accelerator</a>
+            <a>Protect and Build Your Brand</a>
+            <a>Amazon Global Selling</a>
+            <a>Supply to Amazon</a>
+            </ul>
+
+             <ul>
+            <p>Let Us Help You</p>
+            <a>Your Account</a>
+            <a>Returns Centre</a>
+            <a>Recalls and Product Safety Alerts</a>
+            <a>100% Purchase Protection</a>
+            <a>Amazon App Download</a>
+            <a>Help</a>
+            </ul>
+        </div>
+
+        <div class="foot-panel3">
+            <div class="logo"></div>
+            </div>
+
+            <div class="foot-panel4">
+                <div class="pages">
+                    <a>Condition of Use</a>
+                    <a>Privacy Notice</a>
+                    <a>Your Ads Privacy Choices</a>
+                </div>
+                <div class="copyright">
+                    © 1996-2025, Amazon.com, Inc. or its affiliates
+                </div>
+            </div>
+
+
+        
+    </footer>
+</body>
+</html>

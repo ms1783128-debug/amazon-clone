@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+    .cart-container {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+
+.head1{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 25px;
+    
+}
+.para1{
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top: 7px;
+}
+
+.cart-row {
+  display: flex;
+  
+    /* 👈 left + right */
+  gap: 15px;
+  padding: 5px 15px;
+}
+
+/* Image */
+.cart-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 40px;
+}
+
+/* Title */
+.cart-title {
+  flex: 1;              /* 👈 beech me full space lega */
+  font-size: 18px;
+ margin-top: 10px; 
+}
+
+/* Price */
+.cart-price {
+  font-weight: bold;
+ margin-right: 400px;      /* 👈 thoda gap */
+  font-size: 16px;
+  margin-top: 10px;
+  
+}
+
+hr {
+  width: 69%;        /* jitni choti chahiye */
+  /* center me lane ke liye */
+  border: none;
+  height: 1px;
+  background: #ccc;
+}
+
+.price-line {
+  width: 100%;              /* 👈 full width */
+  display: flex;
+  justify-content:center; /* 👈 right side push */
+  
+  
+}
+
+
+
+
+.right-price {
+ margin-left: 500px;      /* 👈 thoda gap */
+  font-size: 15px;
+  margin-top: 10px;
+  color: #ccc;
+}
+hr {
+    
+  margin-top: 10px;
+  border: none;
+  height: 1px;
+  background: #ddd;
+}
+
+ .old2 {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 11px;
+  margin-left: 5px;
+}
+
+.cart-price2 {
+  font-weight: bold;
+ margin-left: 670px;      /* 👈 thoda gap */
+  font-size: 16px;
+  margin-top: 2px;
+  
+}
+</style>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+
+                 <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="add-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-sec">India</p>
+                    </div>
+                 </div>
+
+                 <div class="nav-search">
+                    <select class="search-select">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="search-input">
+                    <div class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                 </div>
+
+                 <div class="nav-signin border">
+                 <p><span>Hello, sign in</span></p>
+                 <p class="nav-sec">Account & Lists</p>
+                 </div>
+
+                 <div class="nav-return border">
+                 <p><span>Returns</span></p>
+                 <p class="nav-sec">& Orders</p>
+                 </div>
+
+                 <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    cart
+                 </div>
+                   </div>
+
+                 <div class="panel">
+                    <div class="panel-all">
+                        <i class="fa-solid fa-bars"></i>
+                        All
+                    </div>
+                    <div class="panel-ops">
+                       <a href="index.html">Home</a>
+                    <a href="fresh.html">Fresh</a>
+                  
+                    <a href="sell.html">Sell</a>
+                    <a href="bestsellers.html">Bestsellers</a>
+                    <a href="Today's Deal.html">Today's Deal</a>
+                    <a href="Mobile">Mobile</a>
+                    <a href="Fashion.html">Fashion</a>
+                    
+                    </div>
+                    <div class="panel-deals">
+                        Shop deals in Electronics
+                    </div>
+                </div>
+    </header>
+
+<h2 class="head1">Delivery from Amazon Fresh</h2>
+<p class="para1">(1 item)</p>
+
+<hr>
+
+<div class="price-line">
+  
+  <span class="right-price">Price</span>
+</div>
+
+<hr>
+<div id="cart-items"></div>
+
+
+
+<div class="cart-price2"></div>
+ 
+
+
+
+
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let container = document.getElementById("cart-items");
+let total = 0;
+
+function renderCart() {
+  container.innerHTML = "";
+  total = 0;
+
+  if(cart.length === 0){
+    container.innerHTML = "<h3>Your cart is empty 🛒</h3>";
+    document.querySelector(".cart-price2").innerText = "";
+    return;
+  }
+
+  cart.forEach((item, index) => {
+
+    total += item.price * item.qty;
+
+    container.innerHTML += `
+      <div class="cart-row">
+
+        <img src="${item.img}" class="cart-img">
+
+        <div class="cart-title">
+          ${item.name} <br>
+          Qty: ${item.qty}
+          
+          <br>
+          <button onclick="increase(${index})">+</button>
+          <button onclick="decrease(${index})">-</button>
+          <button onclick="removeItem(${index})" style="color:red;">Remove</button>
+        </div>
+
+        <div class="cart-price">₹${item.price * item.qty}</div>
+
+      </div>
+
+      <hr>
+    `;
+  });
+
+  document.querySelector(".cart-price2").innerText =
+    "Amazon Fresh Subtotal (" + cart.length + " items): ₹" + total;
+}
+
+/* ➕ Increase */
+function increase(i) {
+  cart[i].qty++;
+  update();
+}
+
+/* ➖ Decrease */
+function decrease(i) {
+  if (cart[i].qty > 1) {
+    cart[i].qty--;
+  }
+  update();
+}
+
+/* ❌ REMOVE ITEM */
+function removeItem(i) {
+  cart.splice(i, 1);   // 👈 yeh item delete karega
+  update();
+}
+
+/* UPDATE STORAGE */
+function update() {
+  localStorage.setItem("cart", JSON.stringify(cart));
+  renderCart();
+}
+
+renderCart();
+</script>

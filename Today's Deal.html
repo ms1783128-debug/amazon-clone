@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today's Deal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+.head{
+    font-size: 26px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.para{
+    font-size: 12px;
+   color: rgb(184, 182, 182);
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .card {
+    background: whitesmoke;
+    width: 220px;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: relative;
+  }
+
+  .card img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+  }
+
+  .discount {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #cc0c39;
+    color: white;
+    font-size: 12px;
+    padding: 4px 6px;
+    border-radius: 4px;
+  }
+
+  .title {
+    font-size: 14px;
+    margin: 8px 0;
+    height: 40px;
+    overflow: hidden;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .mrp {
+    font-size: 12px;
+    text-decoration: line-through;
+    color: gray;
+  }
+
+  .deal {
+    color: red;
+    font-size: 12px;
+  }
+
+  .btn {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: gold;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+  }
+    
+</style>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+
+                 <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="add-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-sec">India</p>
+                    </div>
+                 </div>
+
+                 <div class="nav-search">
+                    <select class="search-select">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="search-input">
+                    <div class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                 </div>
+
+                 <div class="nav-signin border">
+                 <p><span>Hello, sign in</span></p>
+                 <p class="nav-sec">Account & Lists</p>
+                 </div>
+
+                 <div class="nav-return border">
+                 <p><span>Returns</span></p>
+                 <p class="nav-sec">& Orders</p>
+                 </div>
+
+                 <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    cart
+                 </div>
+                   </div>
+
+                 <div class="panel">
+                    <div class="panel-all">
+                        <i class="fa-solid fa-bars"></i>
+                        All
+                    </div>
+                    <div class="panel-ops">
+                       <a href="index.html">Home</a>
+                    <a href="fresh.html">Fresh</a>
+                    <a href="sell.html">Sell</a>
+                    <a href="bestsellers.html">Bestsellers</a>
+                    <a href="Today's Deal.html">Today's Deal</a>
+                    <a href="Mobile.html">Mobile</a>
+                    <a href="Fashion.html">Fashion</a>
+                    
+                    </div>
+                    <div class="panel-deals">
+                        Shop deals in Electronics
+                    </div>
+                </div>
+    </header>
+
+
+  
+  
+
+ 
+
+
+<div class="section2">
+
+  <!-- Top Heading -->
+  <div class="section-header">
+    <h3>Today's Deal</h3>
+    
+  </div>
+  <hr>
+
+  <!-- Slider -->
+  <div class="slider">
+
+   
+
+    
+
+      <!-- Card -->
+      <div class="container">
+
+  <!-- Card 1 -->
+  <div class="card">
+    <div class="discount">33% off</div>
+    <img src="panasonic.jpg" />
+    <div class="title">Panasonic 1.5 Ton 3 Star AC</div>
+    <div class="price">₹35,990</div>
+    <div class="mrp">₹54,000</div>
+    <div class="deal">Limited time deal</div>
+   
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card">
+    <div class="discount">38% off</div>
+    <img src="tv.jpg" />
+    <div class="title">LG 55 inch 4K Ultra HD Smart TV</div>
+    <div class="price">₹40,990</div>
+    <div class="mrp">₹66,290</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card">
+    <div class="discount">38% off</div>
+    <img src="invertor.jpg" />
+    <div class="title">Haier 190L 5 Star Direct Cool Single Door Refrigerator</div>
+    <div class="price">₹15,290</div>
+    <div class="mrp">₹25,790</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+   <div class="card">
+    <div class="discount">38% off</div>
+    <img src="cool 2.jpg" />
+    <div class="title">Samsung 236 L, 3 Star, Convertible, Digital Inverter</div>
+    <div class="price">₹27,490</div>
+    <div class="mrp">₹35,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+  
+
+</div>
+
+    </div>
+
+   
+
+  
+
+  
+  <!-- Slider -->
+  <div class="slider">
+
+   
+
+    <div class="container">
+
+      <!-- Card -->
+      <div class="card">
+    <div class="discount">7% off</div>
+    <img src="plus 2.jpg" />
+    <div class="title">OnePlus Pad Go 2, 30.73 cm (12.1 inch) 2.8K Display, Dol</div>
+    <div class="price">₹33,499</div>
+    <div class="mrp">₹35,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div> 
+      <!-- Repeat cards -->
+<div class="card">
+    <div class="discount">10% off</div>
+    <img src="pad 2.jpg" />
+    <div class="title">XIAOMI Pad 8 [Smartchoice] Flagship Snapdragon 8s Gen</div>
+    <div class="price">₹36,999</div>
+    <div class="mrp">₹40,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+<div class="card">
+    <div class="discount">56% off</div>
+    <img src="clean 1.jpg" />
+    <div class="title">SEZNIK Vacuum Cleaner for Home Use Wet and Dry </div>
+    <div class="price">₹3,992</div>
+    <div class="mrp">₹8,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+
+<div class="card">
+    <div class="discount">8% off</div>
+    <img src="smart.jpg" />
+    <div class="title">Samsung Galaxy S25 Ultra 5G AI Smartphone</div>
+    <div class="price">₹1,18,998</div>
+    <div class="mrp">₹1,29,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+      
+
+      
+      
+
+    </div>
+
+   
+
+  </div>
+
+  
+
+  <!-- Slider -->
+  <div class="slider">
+
+   
+
+    <div class="container">
+
+      <!-- Card -->
+      <div class="card">
+   
+    <img src="cadlec.jpg" />
+    <div class="title">Cadlec CookMate 2000W Induction Cooktop with Crys</div>
+    <div class="price">₹3,149</div>
+    <div class="mrp">₹3,199</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+      <!-- Repeat cards -->
+   <div class="card">
+    <div class="discount">71% off</div>
+    <img src="watch 1.jpg" />
+    <div class="title">Samsung Galaxy Watch6 Classic (Black, 47mm) |</div>
+    <div class="price">₹14,999</div>
+    <div class="mrp">₹50,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>   
+
+    <div class="card">
+    <div class="discount">37% off</div>
+    <img src="ear.jpg" />
+    <div class="title">Samsung Galaxy Buds3 Pro Wireless Earbuds, </div>
+    <div class="price">₹15,749</div>
+    <div class="mrp">₹24,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+     <div class="card">
+    <div class="discount">62% off</div>
+    <img src="deebot.jpg" />
+    <div class="title">ECOVACS Deebot N50 PRO Omni 2 in 1 Robotic Vacuum</div>
+    <div class="price">₹64,999</div>
+    <div class="mrp">₹1,69,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+      
+
+      
+      
+
+    </div>
+
+   
+
+  </div>
+
+
+  
+
+  <!-- Slider -->
+  <div class="slider">
+
+   
+
+    <div class="container">
+
+      <!-- Card -->
+       <div class="card">
+    <div class="discount">83% off</div>
+    <img src="safari.jpg" />
+    <div class="title">Safari Genius Alley Set of 3 (Cabin + Medium + Large) </div>
+    <div class="price">₹4,799</div>
+    <div class="mrp">₹2,,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+      <!-- Repeat cards -->
+       <div class="card">
+    <div class="discount">53% off</div>
+    <img src="mitton.jpg" />
+    <div class="title">Spotzero by Milton Prime Stainless Steel Wringer Spin</div>
+    <div class="price">₹1,399</div>
+    <div class="mrp">₹2,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+       <div class="card">
+    <div class="discount">54% off</div>
+    <img src="bon.jpg" />
+    <div class="title">BonKaso Premium Steel Multipurpose Climb Easy Ant</div>
+    <div class="price">₹2,749</div>
+    <div class="mrp">₹5,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+
+       <div class="card">
+    <div class="discount">70% off</div>
+    <img src="port.jpg" />
+    <div class="title">AYSIS Premium Modular Plastic Shoe Rack for Home</div>
+    <div class="price">₹2,555</div>
+    <div class="mrp">₹8,486</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+      
+
+      
+      
+
+    </div>
+
+   
+
+  </div>
+
+  
+
+  <!-- Slider -->
+  <div class="slider">
+
+   
+
+    <div class="container">
+
+      <!-- Card -->
+      <div class="card">
+    <div class="discount">60% off</div>
+    <img src="yuva.jpg" />
+    <div class="title">WZATCO Yuva Go Pro Fully Automatic Native 1080P </div>
+    <div class="price">₹11,988</div>
+    <div class="mrp">₹29,999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+      <!-- Repeat cards -->
+      <div class="card">
+    <div class="discount">31% off</div>
+    <img src="table.jpg" />
+    <div class="title">ARTIKEL Artidesk Eco Electric Height Adjustable Table </div>
+    <div class="price">₹14,990</div>
+    <div class="mrp">₹21,599</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+    <div class="card">
+    <div class="discount">33% off</div>
+    <img src="protect.jpg" />
+    <div class="title">Trance Cotton Feel Terry Ultra Soft Waterproof Mattress</div>
+    <div class="price">₹815</div>
+    <div class="mrp">₹1.217</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+
+
+     <div class="card">
+    <div class="discount">72% off</div>
+    <img src="car.jpg" />
+    <div class="title">Wishmaster Kids 4x4 Ride-On Jeep Car – 12V Electric</div>
+    <div class="price">₹7,179</div>
+    <div class="mrp">₹25.999</div>
+    <div class="deal">Limited time deal</div>
+    
+  </div>
+    </div>
+  </div>
+  </div>
+
+  <footer>
+        <div class="foot-panel1">
+            Back to Top
+        </div>
+
+        <div class="foot-panel2">
+            <ul>
+            <p>Get to Know Us</p>
+            <a>About Amazon</a>
+            <a>Careers</a>
+            <a>Press Releases</a>
+            <a>Amazon Science</a>
+            </ul>
+
+             <ul>
+            <p>Connect with Us</p>
+            <a>Facebook</a>
+            <a>Twitter</a>
+            <a>Instagram</a>
+            </ul>
+
+             <ul>
+            <p>Make Money with Us</p>
+            <a>Sell on Amazon</a>
+            <a>Sell under Amazon Accelerator</a>
+            <a>Protect and Build Your Brand</a>
+            <a>Amazon Global Selling</a>
+            <a>Supply to Amazon</a>
+            </ul>
+
+             <ul>
+            <p>Let Us Help You</p>
+            <a>Your Account</a>
+            <a>Returns Centre</a>
+            <a>Recalls and Product Safety Alerts</a>
+            <a>100% Purchase Protection</a>
+            <a>Amazon App Download</a>
+            <a>Help</a>
+            </ul>
+        </div>
+
+        <div class="foot-panel3">
+            <div class="logo"></div>
+            </div>
+
+            <div class="foot-panel4">
+                <div class="pages">
+                    <a>Condition of Use</a>
+                    <a>Privacy Notice</a>
+                    <a>Your Ads Privacy Choices</a>
+                </div>
+                <div class="copyright">
+                    © 1996-2025, Amazon.com, Inc. or its affiliates
+                </div>
+            </div>
+
+
+        
+    </footer>
+
+    </body>
+    </html>
